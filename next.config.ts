@@ -1,7 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  rewrites: () => {
+    return [
+      {
+        source: "/api/:path*",
+        destination: "https://sst.xazna.uz/api/:path*/",
+      },
+
+    ];
+  },
 };
 
 export default nextConfig;
